@@ -1,0 +1,78 @@
+body{
+  background-color: blue;
+  padding: 0px;
+  animation: body 1ms infinite alternate;
+  font-family: sans-serif;
+  color: yellow;
+  font-size: 2vw;
+  opacity: 50%;
+  display: flex;
+}
+.button1{
+  color:brown;
+  background-color: tan;
+  border: 2px dotted red;
+}
+.button1:hover{
+  size: 10px;
+}
+.img1{
+  border-radius: 10%;
+  height:10vw;
+  width: 1000vw;
+}
+.img1:hover{
+  width: 15%;
+}
+body:hover{
+  font-size: 0.5vw;
+}
+@keyframes body{
+  0%{
+    background-color: rgb(0, 0, 255);
+    font-size: 20vw;
+  }
+  100%{
+    background-color: white;
+    font-size: 0.5vw;
+  }
+}
+body{
+  background-color: blue;
+  padding: 0px;
+  animation: body 1ms infinite alternate;
+  font-family: sans-serif;
+  color: yellow;
+  font-size: 2vw;
+  opacity: 50%;
+  display: flex;
+}
+.button1{
+  color:brown;
+  background-color: tan;
+  border: 2px dotted red;
+}
+.button1:hover{
+  size: 10px;
+}
+.img1{
+  border-radius: 10%;
+  height:10vw;
+  width: 1000vw;
+}
+.img1:hover{
+  width: 15%;
+}
+body:hover{
+  font-size: 0.5vw;
+}
+@keyframes body{
+  0%{
+    background-color: rgb(0, 0, 255);
+    font-size: 20vw;
+  }
+  100%{
+    background-color: white;
+    font-size: 0.5vw;
+  }
+}
